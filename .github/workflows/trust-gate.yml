@@ -42,8 +42,8 @@ jobs:
           git init --quiet /tmp/cyberbaser
           git -C /tmp/cyberbaser fetch --quiet --depth 1 https://github.com/cybersader/cyberbaser d896c0c362c453461edf81b08ea61ee3ea5331b6
           git -C /tmp/cyberbaser checkout --quiet --detach FETCH_HEAD
-          cd /tmp/cyberbaser/packages/trust
-          bun install --frozen-lockfile
+          bun install --cwd /tmp/cyberbaser/packages/ofm --frozen-lockfile
+          bun install --cwd /tmp/cyberbaser/packages/trust --frozen-lockfile
 
       - name: Read the trust policy from the base branch
         env:

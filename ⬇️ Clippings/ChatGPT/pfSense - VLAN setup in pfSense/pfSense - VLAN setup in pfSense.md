@@ -80,7 +80,7 @@ Let me know if you need help with VLAN tagging on switches or specific pfSense s
 
 **User:**
 
-I'm a bit confused on what to configure in each dashboard. I'm trying to set up...potentially a physically separated type system at layer 2 or at least understand how to do it. The netgate 2100 comes with the marvel switch. - Interfaces > Switch > VLANs - Interfaces > VLANs (I have the below ones) - mvneta0 (wan) 10 DMZ - mvneta0 (wan) 30 HOME\_LAB - mvneta0 (wan) 20 INTERNAL - Interfaces > Interface Assignments Interface Network port WAN - mvneta0 (90:ec:77:91:13:56) LAN - mvneta1 (90:ec:77:91:13:57) OPT1 - VLAN 10 on mvneta0 - wan (DMZ) OPT2 - VLAN 20 on mvneta0 - wan (INTERNAL) OPT3 - VLAN 30 on mvneta0 - wan (HOME\_LAB) I'm trying to understand how to break up the physical ports on the netgate switch and use that in combination (or not in combination) with VLANs
+I'm a bit confused on what to configure in each dashboard. I'm trying to set up...potentially a physically separated type system at layer 2 or at least understand how to do it. The netgate 2100 comes with the marvel switch. - Interfaces > Switch > VLANs - Interfaces > VLANs (I have the below ones) - mvneta0 (wan) 10 DMZ - mvneta0 (wan) 30 HOME\_LAB - mvneta0 (wan) 20 INTERNAL - Interfaces > Interface Assignments Interface Network port WAN - mvneta0 (00:00:5e:00:53:01) LAN - mvneta1 (00:00:5e:00:53:02) OPT1 - VLAN 10 on mvneta0 - wan (DMZ) OPT2 - VLAN 20 on mvneta0 - wan (INTERNAL) OPT3 - VLAN 30 on mvneta0 - wan (HOME\_LAB) I'm trying to understand how to break up the physical ports on the netgate switch and use that in combination (or not in combination) with VLANs
 
 ---
 

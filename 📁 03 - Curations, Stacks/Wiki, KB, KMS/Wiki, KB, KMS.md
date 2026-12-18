@@ -38,8 +38,6 @@ date modified: Sunday, March 2nd 2025, 6:57 pm
 
 # Opinionated Options
 
-- https://base.cybersader.com/%E2%AC%87+INBOX%2C+DROPZONE/From+Other+Wiki/oCISO+Wiki/SecOps+Stack+%26+Resources#Team+Wiki+System
-
 - Business Setting
 	- Obsidian + Git + Plugins + GitHub
 	- Notion - more expensive

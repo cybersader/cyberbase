@@ -40,6 +40,5 @@ date modified: Saturday, May 3rd 2025, 9:07 pm
 - **[[Podman Setup & Container Usage]]**
 - **[[Python Projects]]**
 	- **[[Jsonaut]]**
-- **[[Vehicle Selection in 2020s]]**
 
 %% End Waypoint %%
