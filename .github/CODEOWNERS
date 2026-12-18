@@ -1,0 +1,12 @@
+# Governance, publishing boundary, and CI pipeline files always require
+# explicit maintainer review (satisfies trust-gate.yml prerequisite #4).
+/.cyberbaser/trust.yml @cybersader
+/.cyberbaser/site.yml @cybersader
+/.cyberbaser/url-baseline.xml @cybersader
+/.cyberbaser/publish-legacy-urls.json @cybersader
+/publish.yml @cybersader
+/.github/workflows/ @cybersader
+/.github/scripts/ @cybersader
+/.github/CODEOWNERS @cybersader
+/AGENTS.md @cybersader
+/CLAUDE.md @cybersader

@@ -46,8 +46,8 @@ jobs:
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
         with:
           repository: cybersader/cyberbaser
-          # NON-RUNNABLE PLACEHOLDER: replace only with the reviewed implementation commit.
-          ref: 'c5438067e3dbad336e1b3521f8850a97700a53c3'
+          # Pinned to the same reviewed Cyberbaser commit as publish-site.yml, ofm-check.yml, and trust-gate.yml.
+          ref: 'd896c0c362c453461edf81b08ea61ee3ea5331b6'
           fetch-depth: 1
           path: cyberbaser
           persist-credentials: false

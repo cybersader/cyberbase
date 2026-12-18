@@ -8,6 +8,8 @@ date modified: Saturday, March 15th 2025, 3:25 pm
 ---
 
 > [!tldr] This is my idea for a contributable cyber hub based out of Obsidian
+>
+> **Current live stack (Era 3):** See [[Cyberbaser Architecture & Governance]] for the active `cyberbaser` + Quartz v4.5.2 publishing pipeline, `publish.yml` boundary, and PR governance controls.
 
 %% Begin Landmark %%
 - **[[✒️ Cyberbase Architecture]]**
