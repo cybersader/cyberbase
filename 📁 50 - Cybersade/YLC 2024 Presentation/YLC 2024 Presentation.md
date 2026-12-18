@@ -32,7 +32,7 @@ date modified: Sunday, August 31st 2025, 9:23 pm
 
 
 > [!abstract] Practical Cyber Defenses You've Never Heard Of
-    Join us with FORUM's Information Security Manager, Ben Rader, as he shares practical ways to stay safe online and why security and privacy matter more than ever. Drawing from his professional experience with cyber threats, Ben will discuss topics like cyber deception, protecting your digital identity, and using modern tools to build strong online habits. This talk offers cost-effective and innovative strategies to help you take control of your security and privacy in today's evolving digital world.
+    Join us with Information Security Manager Ben Rader, as he shares practical ways to stay safe online and why security and privacy matter more than ever. Drawing from his professional experience with cyber threats, Ben will discuss topics like cyber deception, protecting your digital identity, and using modern tools to build strong online habits. This talk offers cost-effective and innovative strategies to help you take control of your security and privacy in today's evolving digital world.
 
 # 1. Storytime
 
@@ -238,7 +238,7 @@ Technology is a means to ends
 # 6. The Cybersecurity Game
 
 - By nature technology and systems are abstract and so it's not like highschool and college students can make a big dent.
-- I'm one guy in a company of 400…how do we do it? It's hard by nature. We have to secure complex things that we don't understand and specialized teams of hackers try to thwart that, so we have to rely on security by design
+- Small security teams protecting hundreds of employees — how do we do it? It's hard by nature. We have to secure complex things that we don't understand and specialized teams of hackers try to thwart that, so we have to rely on security by design
 - The proven parts of security are done with mostly math because you can prove it with a formula
 - It all still relates to identity because that relates to interests and game theory
 - So we get good at building walls and checking the people that walk through them
@@ -396,7 +396,7 @@ OLDER IDEAS BELOW:
 - Security - peace of mind
 - I almost got killed by waves in Hawaii true story
 
-## Our Mission at FORUM
+## Organizational Mission
 
 - Helping members live their financial dreams
 
@@ -543,7 +543,6 @@ This is what the paranoid people do and it gives good security hygiene a bad rap
 - [How to Annoy Attackers so They Cry w John Strand 1](../../CybersaderNotion/05%20Notes%20-%20Classes,%20Presentations,%20Pods/How%20to%20Annoy%20Attackers%20so%20They%20Cry%20w%20John%20Strand%201.md)
 - [📁 02 - CyberNews](../../📁%2002%20-%20CyberNews/📁%2002%20-%20CyberNews.md)
 - [📁 07 - Cybersader Arsenal](../../📁%2007%20-%20Cybersader%20Arsenal/📁%2007%20-%20Cybersader%20Arsenal.md)
-- [SecOps Stack & Resources](../../⬇%20INBOX,%20DROPZONE/From%20Other%20Wiki/oCISO%20Wiki/SecOps%20Stack%20&%20Resources.md)
 - [Extreme Privacy](../../📁%2007%20-%20Cybersader%20Arsenal/Extreme%20Privacy/Extreme%20Privacy.md)
 - [OpSec Tierlist](../../📁%2007%20-%20Cybersader%20Arsenal/OpSec%20Tierlist/OpSec%20Tierlist.md)
 - [Email Aliasing](../../📁%2007%20-%20Cybersader%20Arsenal/Personal%20Email/Email%20Aliasing/Email%20Aliasing.md)

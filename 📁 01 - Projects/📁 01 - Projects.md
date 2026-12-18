@@ -19,7 +19,6 @@ date modified: Saturday, May 3rd 2025, 9:07 pm
 - **[[Cynario]]**
 - **[[Git Repo Networks]]**
 - **[[GitHub + Obsidian + Notion - Digital Garden]]**
-- **[[Home Network Wars]]**
 - **[[Interview with a Data Analyst]]**
 - **[[Mothers Day Website]]**
 
