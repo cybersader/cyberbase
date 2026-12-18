@@ -50,6 +50,7 @@ date modified: Saturday, March 15th 2025, 3:25 pm
 - **[[Obsidian Roadmaps]]**
 - **[[Portfolio CMSs]]**
 - **[[Quick Local JS Testing]]**
+- **[[Scalable Obsidian Backend]]**
 - **[[Static Website Services for Obsidian]]**
 - **[[WikiJS Examples]]**
 

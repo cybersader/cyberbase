@@ -18,6 +18,8 @@ publish: true
 - **[[AI Usage in Orgs]]**
 	- [[Claude-AI coding tools governance challenges]]
 - **[[Authentication & Trust Models]]**
+- **[[Collaborative Red Team Engagement Strategy]]**
+- **[[Company Security Strategy from Zero]]**
 - **[[Container Security]]**
 	- **[[Secure Podman Setup]]**
 - **[[Cyber Talent Development]]**
@@ -37,8 +39,10 @@ publish: true
 - **[[GRC]]**
 - **[[Identity Governance]]**
 - **[[Identity Provider]]**
+- **[[IIA 3 Lines Model]]**
 - **[[Incident Response]]**
 - **[[Log Management, Event-Driven Architectures]]**
+- **[[Lookalike Domain Defenses]]**
 - **[[Lucidchart for Data Governance]]**
 - **[[Morals, Ethics, Laws, Regulations, Policies, Procedures & Standards]]**
 	- [[Indiana Cyber Regulation, Laws]]
@@ -50,6 +54,7 @@ publish: true
 - **[[Organization Documentation & Wikis]]**
 - **[[Out-of-Band Communications]]**
 - **[[Physical Security]]**
+- **[[Prioritization Formulas]]**
 - **[[Remote Desktop Gateways]]**
 - **[[Scripting Security]]**
 - **[[Secure Cyber Environment]]**

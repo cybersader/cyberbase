@@ -14,6 +14,7 @@ date modified: Sunday, January 5th 2025, 9:20 pm
 - **[[⬇️ Statistics]]**
 - **[[Catholic & Christian Taxonomies]]**
 - **[[Child Online Safety Tech Stack]]**
+- **[[Home-Ec 2025]]**
 - **[[YLC 2024 Presentation]]**
 
 %% End Waypoint %%

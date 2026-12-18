@@ -13,17 +13,12 @@ publish: true
 - **[[Arc Browser on Windows]]**
 - **[[Awesome Password Security]]**
 	- [[Self-Hosted Bitwarden]]
-- **[[BCDR, DFIR]]**
-- **[[Company Security Strategy from Zero]]**
 - **[[Content Link Downloader]]**
-- **[[Copy & Paste Nuance - CLI & Virtualization]]**
 - **[[Fake Login Forms for Testing]]**
 - **[[Financial Cyber]]**
 - **[[From Other Wiki]]**
 - **[[Go Pro as a Webcam]]**
 - **[[Governance, Mgmt]]**
-- **[[Lookalike Domain Defenses]]**
-- **[[Malware Sandboxing]]**
 - **[[MCP and Obsidian]]**
 - **[[Modern Financial Industry Tech]]**
 - **[[Productivity Tech]]**
@@ -34,6 +29,5 @@ publish: true
 - **[[Video Ideas]]**
 - **[[Vim]]**
 - **[[Windows 11 UI Stuff]]**
-- **[[Windows BCDR]]**
 
 %% End Waypoint %%
