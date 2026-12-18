@@ -18,6 +18,7 @@ date modified: Tuesday, April 9th 2024, 9:01 pm
 - **[[Awesome Collaboration]]**
 - **[[Awesome Cyber Resource Curations]]**
 - **[[Awesome Dark Web Terms]]**
+- **[[Awesome DFIR]]**
 - **[[Awesome EDC]]**
 - **[[Awesome IAM]]**
 - **[[Awesome List Templates & Tools]]**
@@ -52,6 +53,7 @@ date modified: Tuesday, April 9th 2024, 9:01 pm
 - **[[Physical Storage]]**
 - **[[Polling Tools]]**
 - **[[Resume & CV Builders]]**
+- **[[SecOps Stack & Resources]]**
 - **[[Teleprompters]]**
 - **[[Website to Cure Boredom]]**
 - **[[Wiki, KB, KMS]]**
