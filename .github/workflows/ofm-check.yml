@@ -33,6 +33,8 @@ jobs:
           fetch-depth: 0
 
       - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: '1.3.11'
 
       - name: Fetch the validator (@cyberbaser/ofm)
         run: |

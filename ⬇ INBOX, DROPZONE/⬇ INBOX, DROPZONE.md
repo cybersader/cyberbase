@@ -10,7 +10,6 @@ publish: true
 
 %% Begin Waypoint %%
 - **[[⬇️ New Tools]]**
-- **[[3D Printing]]**
 - **[[Arc Browser on Windows]]**
 - **[[Awesome Password Security]]**
 	- [[Self-Hosted Bitwarden]]
@@ -29,7 +28,6 @@ publish: true
 - **[[Modern Financial Industry Tech]]**
 - **[[Productivity Tech]]**
 - **[[Public Threat Actor Reporting, Blacklists]]**
-- **[[Smart Blinds]]**
 - **[[Store Now Decrypt Later]]**
 - **[[Symbolic Links in Obsidian]]**
 - **[[Team Resource Management]]**

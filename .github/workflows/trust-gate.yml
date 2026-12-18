@@ -32,12 +32,18 @@ jobs:
           fetch-depth: 0
 
       - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: '1.3.11'
 
       - name: Fetch the classifier (@cyberbaser/trust)
         run: |
-          git clone --depth 1 https://github.com/cybersader/cyberbaser /tmp/cyberbaser
-          cd /tmp/cyberbaser/packages/trust
-          bun install --frozen-lockfile
+          # Pinned to the same reviewed Cyberbaser commit as publish-site.yml and ofm-check.yml.
+          # Move these pins together through a reviewed vault commit.
+          git init --quiet /tmp/cyberbaser
+          git -C /tmp/cyberbaser fetch --quiet --depth 1 https://github.com/cybersader/cyberbaser d896c0c362c453461edf81b08ea61ee3ea5331b6
+          git -C /tmp/cyberbaser checkout --quiet --detach FETCH_HEAD
+          bun install --cwd /tmp/cyberbaser/packages/ofm --frozen-lockfile
+          bun install --cwd /tmp/cyberbaser/packages/trust --frozen-lockfile
 
       - name: Read the trust policy from the base branch
         env:

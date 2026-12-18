@@ -4,7 +4,6 @@
 
 [ETL (Extract Transform Load) & Data Integration & Data Replication](Modern%20Data%20Engineering%20Stack%20for%20Cyber/ETL%20(Extract%20Transform%20Load)%20&%20Data%20Integration%20&%20%20ea43ab9cc663403caf7ae9b16faa3c36.md)
 
-[Pandas](Modern%20Data%20Engineering%20Stack%20for%20Cyber/Pandas.md)
 
 [APIs & Integrations](Modern%20Data%20Engineering%20Stack%20for%20Cyber/APIs%20&%20Integrations%203e7ff7dfd02e485dacde375e815537aa.md)
 

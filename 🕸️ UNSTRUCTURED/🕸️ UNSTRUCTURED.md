@@ -9,12 +9,10 @@ date modified: Friday, January 31st 2025, 4:34 pm
 %% Begin Landmark %%
 - **[[⬇️ Hacking Ideas]]**
 - **[[⬇️ Misc_Links]]**
-- **[[2025 Cybersecurity Goals]]**
 - **[[AI & Security by Obscurity]]**
 - **[[AI Ethics & Morality]]**
 - **[[Android Shortcuts]]**
 - **[[AR Glasses]]**
-- [[Audio to Multiple Headphones]]
 - **[[Awesome Web Design]]**
 - [[Backups - The 3,2,1 Rule]]
 - **[[Bluesky Social]]**
@@ -27,7 +25,6 @@ date modified: Friday, January 31st 2025, 4:34 pm
 - [[Copy Relative Path in Obsidian + Image Editing]]
 - **[[Core Cyber Issue - Lack of Contextual Knowledge]]**
 - [[CPEs for Future CISSP]]
-- [[Cutting Stock Problem]]
 - **[[Cyber Education]]**
 - [[Cyber Reports, Trends]]
 - **[[Cybersecurity Certifications]]**
@@ -57,7 +54,6 @@ date modified: Friday, January 31st 2025, 4:34 pm
 - [[LibreOffice]]
 - [[Markdown Practices in Obsidian]]
 - **[[Media File Management]]**
-- **[[Metals]]**
 - **[[Microsoft Outlook]]**
 - **[[Misc Web Dev]]**
 - **[[Obsidian Markdown Slides Testing]]**
@@ -65,7 +61,6 @@ date modified: Friday, January 31st 2025, 4:34 pm
 - **[[Obsidian Vaults with Cybersecurity]]**
 - **[[OSINT]]**
 - **[[Personal Devices]]**
-	- **[[Smart Phones]]**
 - **[[Phones, Secure, Pentest]]**
 - **[[Photo Filtering, Color, LUTs]]**
 - **[[Prioritization Formulas]]**
@@ -83,7 +78,6 @@ date modified: Friday, January 31st 2025, 4:34 pm
 - **[[Tech Stacks from Tech Content Creators]]**
 - **[[The Four T's of Stewardship]]**
 - **[[Tmux]]**
-- **[[Todo List Apps]]**
 - **[[Unicode]]**
 	- **[[Emojis]]**
 - **[[Unifi Home Networks]]**
@@ -93,7 +87,6 @@ date modified: Friday, January 31st 2025, 4:34 pm
 - [[Why You Should Ask Stupid Questions]]
 - **[[Windows Desktop Provisioning]]**
 - [[Windows Lock vs Sleep Screen]]
-- [[Xbox Controllers]]
 - **[[Xbox Home Networking]]**
 
 %% End Landmark %%

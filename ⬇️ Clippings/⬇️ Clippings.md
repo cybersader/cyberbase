@@ -4,43 +4,29 @@
 - **[[ChatGPT]]**
 	- **[[2FA Backup and Recovery]]**
 
-	- **[[Affordable roller shades Home Assistant]]**
-	- **[[Amazon Made in USA Filter]]**
-	- **[[American Made Laundry Baskets]]**
 
 	- **[[Android Portmaster alternatives]]**
 	- **[[Best Budget Mic Options]]**
-	- **[[Budget Zwift Setup Guide]]**
-	- **[[Calling Out Arrogance]]**
 
-	- **[[Chlorine and pH in hot tubs]]**
 	- **[[Codex CLI VS Code Setup]]**
 	- **[[Credit Freeze vs Fraud Alert]]**
 	- **[[Display Android on Windows]]**
 	- **[[Download m3u8 video]]**
 	- **[[Draft and Cyber Roles]]**
 
-	- **[[Getting Out of Mud]]**
 	- **[[Hacking Motivations and Shifts]]**
-	- **[[iPhone Alarm Settings Guide]]**
 	- **[[Legal Documents to Keep]]**
 
 	- **[[Meta-framework]]**
-	- **[[Mosquito control near hot tub]]**
 	- **[[Open Explorer in PS]]**
-	- **[[Optimum Racing Sim Setup]]**
 	- **[[pfSense - View pfSense Blocked Traffic]]**
 	- **[[pfSense - VLAN setup in pfSense]]**
 	- **[[pfSense- DNS Rebinding and NAT Reflection]]**
-	- **[[Poster Storage Solutions]]**
 	- **[[Secular Santa Claus Origins]]**
 	- **Smart light connection routes**
 		- [[Smart light landscape]]
 	- **[[Social engineering printer attacks]]**
-	- **[[Spa cleaning process]]**
-	- **[[Suicide Lane Usage Rules]]**
 	- **[[Tag Selection Workflow Options]]**
-	- **[[Texas Outdoor Adventures]]**
 	- **[[TrueNAS storage tools]]**
 	- **[[VLC Alternatives for Android]]**
 
@@ -114,9 +100,7 @@
 	- **[[Cursor]]**
 	- **[[Dangerzone_rocks]]**
 	- **[[Dioxus]]**
-	- **[[Donotpay]]**
 	- **[[EasyOptOuts]]**
-	- **[[Emma Budget App]]**
 	- **[[eramba]]**
 	- **[[Fakeupdate]]**
 	- **[[Fava]]**
@@ -129,11 +113,9 @@
 	- **[[Formance]]**
 	- **[[Formed]]**
 	- **[[ForwardEmail.net]]**
-	- **[[Garmin Pay]]**
 	- **[[Ghostfolio]]**
 	- **[[Gitbutler]]**
 	- **[[Gitea]]**
-	- **[[Glint]]**
 	- **[[Google Map Plus Codes]]**
 	- **[[Google Pay]]**
 	- **[[Google Wallet]]**
@@ -143,7 +125,6 @@
 	- **[[Grayjay App]]**
 	- **[[HandBrake]]**
 	- **[[hledger]]**
-	- **[[Honeydue]]**
 	- **[[Houston Command Center]]**
 	- **[[Hushed]]**
 	- **[[Invariant Labs]]**
@@ -151,7 +132,6 @@
 	- **[[IronVest]]**
 	- **[[Khoj]]**
 	- **[[Kimi K2]]**
-	- **[[Kiro]]**
 	- **[[Kittl]]**
 	- **[[Klutch Card]]**
 	- **[[Kortex]]**
@@ -164,22 +144,17 @@
 	- **[[Makemydrivefun]]**
 	- **[[Maybe Finance]]**
 	- **[[MegaMem]]**
-	- **[[Mercury_personal_banking]]**
 	- **[[Metube]]**
 	- **[[Minimal Theme for Twitter]]**
 	- **[[MKVToolNix]]**
-	- **[[Monarchmoney]]**
 	- **[[Monero_project]]**
-	- **[[MoneyWiz]]**
 	- **[[Moon]]**
 	- **[[mouseless.click]]**
 	- **[[Msty]]**
-	- **[[MyBudgetCoach]]**
 	- **[[n8n]]**
 	- **[[Napkin]]**
 	- **[[Nomorobo]]**
 	- **[[Notesnook]]**
-	- **[[Nothing Tech US]]**
 	- **[[Notion Calendar]]**
 	- **[[Ollama]]**
 	- **[[Omg.lol]]**
@@ -195,12 +170,10 @@
 	- **[[Papermoney_finance]]**
 	- **[[Paypal]]**
 	- **[[Paysafe]]**
-	- **[[Peek Money]]**
 	- **[[Peertube]]**
 	- **[[Photopea]]**
 	- **[[Pintree]]**
 	- **[[PocketBase]]**
-	- **[[Pocketsmith]]**
 	- **[[Postmark]]**
 	- **[[PowerToys]]**
 	- **[[Printify]]**
@@ -262,13 +235,10 @@
 	- **[[Zelle]]**
 	- **[[Zivver Security]]**
 - **[[Websites]]**
-	- ** quantum trainer**
-		- [[quantum trainer]]
 	- **[[Algorа]]**
 	- **[[CYGNVS]]**
 	- **[[DFIR-IRIS]]**
 	- **[[DMARC Vendors and Solutions]]**
-	- **[[Gruv]]**
 	- **[[Humble Bundle]]**
 	- **[[LoggingSucks]]**
 	- **[[Openbazaar]]**
@@ -281,9 +251,7 @@
 	- **[[Server Part Deals - Enterprise Drives]]**
 	- **[[St Paul Center]]**
 	- **[[Techlore]]**
-	- **[[Tertulia]]**
 	- **Untitled**
-		- [[Quantum Trainer]]
 	- **[[Xkcd]]**
 - **[[Wikipedia]]**
 - **[[YouTube]]**

@@ -1,5 +1,7 @@
 # Claude Agent Instructions - Obsidian Vault Organization
 
+> **Vault-wide charter:** Read `/AGENTS.md` (and `/CLAUDE.md`) at the repository root first for live Era 3 Cyberbase rules (`cyberbaser`, `publish.yml`, `url-baseline.xml`, `ofm-check`, `.cyberbaser/trust.yml`). Note that `KNOWLEDGE_BASE_PHILOSOPHY.md` in this folder documents the standalone software/research KB convention (`SCREAMING_SNAKE_CASE.md`); inside Cyberbase itself, Title Case folder notes (`Folder Name/Folder Name.md`) are canonical.
+
 ## Context
 
 This directory contains **comprehensive documentation and concepts** about organizing knowledge in Obsidian vaults, including:

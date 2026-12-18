@@ -111,7 +111,6 @@ SORT file.mtime DESC LIMIT 10
 | [[⬇ INBOX, DROPZONE/MCP and Obsidian/MCP and Obsidian.md\|MCP and Obsidian]]                                                                                                     | Fri - 11/14/2025, 10:31 PM |
 | [[⬇ INBOX, DROPZONE/⬇ INBOX, DROPZONE.md\|⬇ INBOX, DROPZONE]]                                                                                                                    | Fri - 11/14/2025, 10:30 PM |
 | [[📁 12 - Content Creation/⬇️ Content Creation Stack Ideas/⬇️ Content Creation Stack Ideas.md\|⬇️ Content Creation Stack Ideas]]                                                 | Tue - 11/11/2025, 7:53 PM  |
-| [[⬇️ Clippings/ChatGPT/Affordable roller shades Home Assistant/Affordable roller shades Home Assistant.md\|Affordable roller shades Home Assistant]]                             | Tue - 11/11/2025, 3:38 PM  |
 | [[📁 07 - Cybersader Arsenal/Home Lab, Home Server/Backup TrueNAS Boot Drive & TrueCommand/Backup TrueNAS Boot Drive & TrueCommand.md\|Backup TrueNAS Boot Drive & TrueCommand]] | Sun - 11/9/2025, 7:20 PM   |
 | [[📁 07 - Cybersader Arsenal/📁 07 - Cybersader Arsenal.md\|📁 07 - Cybersader Arsenal]]                                                                                         | Sun - 11/9/2025, 6:35 PM   |
 
@@ -160,7 +159,7 @@ SORT file.mtime DESC LIMIT 10
 
 # 📚 About | The Wiki
 
-My public and contributable base/wiki for cybersecurity, cyber resilience, and cyber-related topics. Utilizes Notion, Obsidian, and Github to sync content.  For now this is my "digital garden", "second brain", and fortress of the cybersader.
+My public and contributable base/wiki for cybersecurity, cyber resilience, and cyber-related topics. Authored in Obsidian, versioned in GitHub, and published via [cyberbaser](https://cybersader.github.io/cyberbaser/). For now this is my "digital garden", "second brain", and fortress of the cybersader.
 
 > A beacon for the assembly and dissemination of cyber wisdom, this platform stands as a formidable citadel, a testament to my dedication as a Cybersader, committed to enriching the collective intellect. Initially serving as a crucible for my own insights, it is adorned with the digital ramparts and moats designed to safeguard knowledge. Yet, its ambition extends far beyond, aspiring to evolve into a dynamic, contributory nexus for the cyber-savvy and the intellectually studious. This endeavor is the essence of social knowledge curation—a concept pioneered by Wikipedia, yet here, under the banner of the Cybersader, I seek to refine and reimagine its potential. My vision is to build not just a platform, but a fortress of wisdom, more intuitive in its use and replicable, allowing others to establish resilient bastions of cyber knowledge across the realm. Here, every contribution is forged in fire, every shared insight a shield to the industry, paving the way for an unprecedented expansion of cyber knowledge landscapes, under the watchful eye of the Cybersader.
 
