@@ -111,7 +111,6 @@ SORT file.mtime DESC LIMIT 10
 | [[⬇ INBOX, DROPZONE/MCP and Obsidian/MCP and Obsidian.md\|MCP and Obsidian]]                                                                                                     | Fri - 11/14/2025, 10:31 PM |
 | [[⬇ INBOX, DROPZONE/⬇ INBOX, DROPZONE.md\|⬇ INBOX, DROPZONE]]                                                                                                                    | Fri - 11/14/2025, 10:30 PM |
 | [[📁 12 - Content Creation/⬇️ Content Creation Stack Ideas/⬇️ Content Creation Stack Ideas.md\|⬇️ Content Creation Stack Ideas]]                                                 | Tue - 11/11/2025, 7:53 PM  |
-| [[⬇️ Clippings/ChatGPT/Affordable roller shades Home Assistant/Affordable roller shades Home Assistant.md\|Affordable roller shades Home Assistant]]                             | Tue - 11/11/2025, 3:38 PM  |
 | [[📁 07 - Cybersader Arsenal/Home Lab, Home Server/Backup TrueNAS Boot Drive & TrueCommand/Backup TrueNAS Boot Drive & TrueCommand.md\|Backup TrueNAS Boot Drive & TrueCommand]] | Sun - 11/9/2025, 7:20 PM   |
 | [[📁 07 - Cybersader Arsenal/📁 07 - Cybersader Arsenal.md\|📁 07 - Cybersader Arsenal]]                                                                                         | Sun - 11/9/2025, 6:35 PM   |
 

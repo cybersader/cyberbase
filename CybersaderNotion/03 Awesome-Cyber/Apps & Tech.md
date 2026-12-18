@@ -27,6 +27,5 @@
 
 [Digital Content Creation](Apps%20&%20Tech%205a9eda9c48e44828a20699d2088ad11b/Digital%20Content%20Creation.md)
 
-[Home-Related](Apps%20&%20Tech%205a9eda9c48e44828a20699d2088ad11b/Home-Related.md)
 
 [Browser](Apps%20&%20Tech%205a9eda9c48e44828a20699d2088ad11b/Browser.md)

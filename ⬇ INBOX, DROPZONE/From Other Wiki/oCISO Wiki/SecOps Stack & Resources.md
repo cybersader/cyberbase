@@ -119,13 +119,9 @@ A team wiki system encourages collaboration and innovation.
 
 ## Disaster Preparedness, Ransomware
 
-- Side-Channel Comms
-	- GSOC Slack
-
 ### Ransomware
 
 - [Ransomware Hostage Rescue Manual](https://www.knowbe4.com/hubfs/Ransomware-Hostage-Rescue-Manual.pdf)
-- [Ransomware Playbook Discussion - Overview](https://dev.azure.com/karauctionservices/oCISO/_wiki/wikis/oCISO.wiki/51499/Ransomware-Playbook-Discussion)
 
 ## Threat Hunting, DFIR
 

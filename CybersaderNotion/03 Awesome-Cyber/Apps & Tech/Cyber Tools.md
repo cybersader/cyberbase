@@ -9,7 +9,6 @@
 
 ## Visibility
 
-[Teleseer](Cyber%20Tools/Teleseer.md)
 
 - 
 -

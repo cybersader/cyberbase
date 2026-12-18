@@ -33,7 +33,6 @@
 
 [Grad School Papers and Presentations](03%20Awesome-Cyber/Grad%20School%20Papers%20and%20Presentations.md)
 
-[Undergrad Projects](03%20Awesome-Cyber/Undergrad%20Projects.md)
 
 ---
 
