@@ -10,6 +10,7 @@ date modified: Sunday, November 3rd 2024, 10:03 pm
 
 %% Begin Waypoint %%
 - **[[⬇️ Self-Hosting DROP]]**
+- **[[Media File Management]]**
 
 %% End Waypoint %%
 # Ideas, TODO
