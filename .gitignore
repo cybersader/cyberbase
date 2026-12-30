@@ -94,3 +94,6 @@ Temporary Items
 
 # Ignore Smart Connections folder
 .smart-connections
+
+# Local search index (ck)
+.ck/
